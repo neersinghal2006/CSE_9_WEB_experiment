@@ -1,0 +1,49 @@
+body {
+    font-family: "Times New Roman", Times, serif;
+    margin: 20px;
+}
+
+ 
+.header {
+    display: block;
+    background-color: #d3d3d3;
+    text-align: center;
+    padding: 15px;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+ 
+.header span {
+    display: inline;
+    color: red;
+}
+
+ 
+.nav-inline-block {
+    margin-bottom: 10px;
+}
+
+.nav-inline-block a {
+    display: inline-block;
+    background-color: #add8e6;
+    color: #0000ee;
+    padding: 8px 12px;
+    margin-right: 5px;
+    text-decoration: underline;
+}
+
+ 
+.nav-float a {
+    float: left;
+    background-color: #90ee90;
+    color: #0000ee;
+    padding: 8px 12px;
+    margin-right: 8px;
+    text-decoration: underline;
+}
+
+ 
+.clear {
+    clear: both;
+}
